@@ -149,7 +149,7 @@ People browse a hub with [issue-hub-board](https://github.com/mueedqadri/issue-h
 a separate web app: a Linear-style list and board with ⌘K, filters, and an
 issue panel that shows the project, its plan and documents, related issues
 and the issue's files. `issue-hub view [hub ...]` opens it read-only (more
-hubs to switch between), `issue-hub board` opens its editable kanban, and
+hubs to switch between), `issue-hub board` opens the same board with editing on, and
 `issue-hub export <dir>` writes a static site. If it isn't installed, these
 commands print how to install it; agents don't need it to work on a hub.
 

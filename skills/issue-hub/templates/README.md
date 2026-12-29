@@ -25,4 +25,4 @@ edit them the same way.
 ### Canceled (0)
 
 ---
-*Started {{DATE}}. The Issues Overview block is rebuilt by the board; edit the lines by hand only when the board is not in use.*
+*Started {{DATE}}. The board moves an issue's line when someone changes it there; move the line by hand when you change the issue file.*
